@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "updated_at": "2026-04-11T00:00:00Z",
+  "categories": [
+    {"key": "coding", "label": "编程", "icon": "code"},
+    {"key": "writing", "label": "写作", "icon": "pen"},
+    {"key": "analysis", "label": "分析", "icon": "chart"},
+    {"key": "devops", "label": "运维", "icon": "server"}
+  ],
+  "skills": [
+    {
+      "name": "code-review-pro",
+      "label": "高级代码审查",
+      "description": "深度审查代码，覆盖安全、性能、架构、可维护性四个维度",
+      "author": "pq",
+      "version": "1.0.0",
+      "category": "coding",
+      "tags": ["review", "security", "performance"],
+      "file": "skills/coding/code-review-pro.md"
+    },
+    {
+      "name": "prompt-chain",
+      "label": "提示词链",
+      "description": "将复杂任务拆分为多步提示词链，逐步引导 AI 完成",
+      "author": "pq",
+      "version": "1.0.0",
+      "category": "coding",
+      "tags": ["prompt", "chain", "workflow"],
+      "file": "skills/coding/prompt-chain.md"
+    },
+    {
+      "name": "refactor-advisor",
+      "label": "重构顾问",
+      "description": "分析代码坏味道，给出重构建议和具体步骤",
+      "author": "pq",
+      "version": "1.0.0",
+      "category": "coding",
+      "tags": ["refactor", "clean-code", "design-pattern"],
+      "file": "skills/coding/refactor-advisor.md"
+    },
+    {
+      "name": "blog-writer",
+      "label": "技术博客写手",
+      "description": "将技术内容转化为高质量博客文章，支持中英双语",
+      "author": "pq",
+      "version": "1.0.0",
+      "category": "writing",
+      "tags": ["blog", "writing", "technical"],
+      "file": "skills/writing/blog-writer.md"
+    },
+    {
+      "name": "doc-generator",
+      "label": "文档生成器",
+      "description": "根据代码自动生成 API 文档、README、使用指南",
+      "author": "pq",
+      "version": "1.0.0",
+      "category": "writing",
+      "tags": ["documentation", "api", "readme"],
+      "file": "skills/writing/doc-generator.md"
+    },
+    {
+      "name": "data-analyzer",
+      "label": "数据分析师",
+      "description": "分析数据集，生成可视化图表和洞察报告",
+      "author": "pq",
+      "version": "1.0.0",
+      "category": "analysis",
+      "tags": ["data", "visualization", "report"],
+      "file": "skills/analysis/data-analyzer.md"
+    },
+    {
+      "name": "log-detective",
+      "label": "日志侦探",
+      "description": "分析日志文件，定位异常和错误根因",
+      "author": "pq",
+      "version": "1.0.0",
+      "category": "devops",
+      "tags": ["log", "debug", "troubleshoot"],
+      "file": "skills/devops/log-detective.md"
+    },
+    {
+      "name": "genui-dashboard",
+      "label": "Dashboard 生成器",
+      "description": "用 Generative UI 生成交互式仪表盘，支持图表和数据展示",
+      "author": "pq",
+      "version": "1.0.0",
+      "category": "analysis",
+      "tags": ["dashboard", "genui", "visualization", "jsx-ui"],
+      "file": "skills/analysis/genui-dashboard.md"
+    }
+  ]
+}
